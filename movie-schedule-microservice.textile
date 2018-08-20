@@ -1,0 +1,31 @@
+In this microservice, the theatre-owner is able to schedule the movie that he wants to play in his theatre by providing the fields like movie id and name, show-timings depends on duration of movie and no. of shows, ticket pricing during weekdays and weekends, start and end date of bookings.
+
+Input: 
+[{
+   "movie-id":"1",
+   "movie-name":"Avengers: Infinity War",
+   "show-timings":"10am, 2pm, 6pm, 10pm",
+   "ticket-prices":"[{
+			"weekdays":"150",
+			"weekends":"250",
+		    }]",    
+   "booking-start-date":"20/08/2018",
+   "booking-end-date":"27/08/2018"
+}]
+
+Output: 
+{
+   "SourceNodeType": "Movie-Schedule",
+	"SourceNodeProperty": {
+		   "movie-id":"1",
+   		   "movie-name":"Avengers: Infinity War",
+   		   "show-timings":"10am, 2pm, 6pm, 10pm",
+		   "ticket-prices":"[{
+					"weekdays":"150",
+					"weekends":"250",
+				    }]",    
+		   "booking-start-date":"20/08/2018",
+		   "booking-end-date":"27/08/2018"
+	}
+
+}
