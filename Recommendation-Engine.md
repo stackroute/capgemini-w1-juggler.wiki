@@ -1,2 +1,0 @@
-Description: 
-With the growing amount of information on world wide web and with significant rise number of users, it becomes increasingly important for companies to search, map and provide them with the relevant chunk of information according to their preferences and tastes.A recommendation engine filters the data and recommends the most relevant movies to users. It first captures the past behaviour of a customer and based on that, recommends movies which the users might like.
