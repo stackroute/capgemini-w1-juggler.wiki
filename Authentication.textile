@@ -3,7 +3,7 @@ The data from the user is retrieved and is compared with the data from the datab
 Input
 [{"email-Id":"saishree@gmail.com",
    "password":"abhkh112",
-   "phone_No":9898898989
+   "phone_Number":"9898898989"
    }]
 
 Output
