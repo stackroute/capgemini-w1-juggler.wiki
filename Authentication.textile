@@ -1,3 +1,6 @@
+Objective:
+The objective is to validate the distributor/owner/customer details 
+
 The data from the user is retrieved and is compared with the data from the database. If both are matching then the distributor/owner is allowed access further.
 
 Input
