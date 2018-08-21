@@ -46,8 +46,7 @@
                "booking-end-date":"27/08/2018"
              }
               “theatre name”:“Asian”,
-             { 
-              
+             {
                “theatre city”:“Bangalore”,
                “theatre location”: “koramangala,3-5-123,opposite:stackroute”,
                “Number of seats”: “100”,
