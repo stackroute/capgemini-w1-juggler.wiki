@@ -6,7 +6,8 @@ The data from the user is retrieved in a secure manner and is compared with the 
 Input
 [{"email-Id":"saishree@gmail.com",
    "password":"abhkh112",
-   "phone_Number":"9898898989"
+   "phone_Number":"9898898989",
+   "Role":"Distributor"
    }]
 
 Output
