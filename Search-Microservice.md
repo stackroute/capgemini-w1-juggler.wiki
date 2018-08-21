@@ -6,6 +6,8 @@
 ![](https://lh3.googleusercontent.com/jUPSbBgnMf9ZNGXQYQskra_fe0U8-f_UPKRJkiWeUbb6LtgPUs2hirJpf3qIs_V0kSsnExL4uJqhsxws1cvl=w1301-h678-rw)
 
 
+
+
 [{"city":"Bangalore"
  { “MovieName”:“RamLeela”
       {
@@ -69,7 +71,6 @@
                                             }
                                  }]",
                "booking-end-date":"27/08/2018" 
-             
              } 
           ]
        }
