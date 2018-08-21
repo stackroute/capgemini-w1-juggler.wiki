@@ -28,3 +28,5 @@ In this micro-service, The theatre owner after logging  into the system and ente
 `}]`
 
 
+<img src="https://image.ibb.co/g0So5z/theatre_registration.jpg"/>
+
