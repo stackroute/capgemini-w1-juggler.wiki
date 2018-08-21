@@ -5,6 +5,4 @@ Our objective is to build an flexible and effective movie ticket booking system 
  
 ***
 
-<img src="https://image.ibb.co/g0So5z/theatre_registration.jpg"/>
-
 ***
