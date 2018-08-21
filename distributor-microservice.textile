@@ -16,4 +16,4 @@ Input:
 "Language":"Telugu,Tamil,English"
 ]}
 
-
+<img src="https://image.ibb.co/m7aZvz/Untitled_Diagram.jpg"/>
