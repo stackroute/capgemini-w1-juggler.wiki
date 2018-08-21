@@ -1,4 +1,4 @@
-Theater registration micro-service :
+Theatre registration micro-service :
 Objective:
   The owner enters all the details of the theater to get registered his theater.
 
