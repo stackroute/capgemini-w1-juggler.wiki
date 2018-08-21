@@ -43,8 +43,7 @@
                                             "silver":"50"                     
                                             }
                                  }]",
-               "booking-end-date":"27/08/2018" 
-
+               "booking-end-date":"27/08/2018"
              }
               “theatre name”:“Asian”,
              { 
