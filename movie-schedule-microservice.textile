@@ -2,37 +2,33 @@ In this microservice, the theatre-owner is able to schedule the movie that he wa
 
 Input: 
 `
-[{
-"theatre-name":"PVR"{
-        "MovieName":"RamLeela"{
-"Poster":"something.com",
-"ReleaseDate":"17-01-1997",
-"MovieDuration":"2:30:00",
-"Hero":"Ranveer",
-"Heoine":"Deepika",
-"Director":"Stackroute",
-"Genre":"["Romance","Action"]",
-"Synopsis":"A heroine mad for hero fights against all the hurdles and losses him",
-"Format":"7D",
+“TheatreId”:“1”,
+“TheatreName”:“PVR”,
+“TheatreCity”:“Bangalore”,
+“TheatreLocation”: “koramangala,3-5-123,opposite:stackroute”,
+“TheatreLicenseNo.” : “1006A”,
+“NumberOfSeats”: “100”,
+“TypesOfSeats”: [{"platinum":“25”,“gold”:“50”,“silver”:"25"}],
+“SeatLayout”:“some file"
+"MovieName":"RamLeela"{
+"MovieTitle":"RamLeela",
+"Poster":"something.com", 
+"ReleaseDate":"22/08/2018", 
+"MovieDuration":"2:30:00", 
+"Hero":"Ranveer", 
+"Heoine":"Deepika", 
+"Director":"Stackroute", 
+"Genre":["Romance","Action"], 
+"Synopsis":"A heroine mad for hero fights against all the hurdles and losses him", 
+"Format":"2D", 
 "Language":["Telugu","Tamil","English"]
-}
-        "no. of shows":"4",
-        "show-timings":"10am, 2pm, 6pm, 10pm",
-        "types of seats":"platinum, gold, silver",
-        "no. of seats":"100",
-        "ticket-prices":{
-                "weekdays":{
-                         "platinum":"150",
-                         "gold":"100",
-                         "silver":"70"
-}
-                "weekends":{
-                         "platinum":"200",
-                         "gold":"150",
-                         "silver":"100"                         
-}
-}
-        "booking-end-date":"27/08/2018"
-}
-}]
+},
+"ShowNumber":"4",
+"ShowTimings":["10am", "1pm", "6pm", "10pm"],
+"TicketPrices":{
+"Weekdays":{"platinum":“150”,“gold”:“100”,“silver”:"70"},
+"Weekends":{"platinum":“200”,“gold”:“150”,“silver”:"100"}
+},
+"BookingEndDate":"29/08/2018"
+} 
 `
