@@ -4,11 +4,17 @@ Input:
 `
 [{
 "theatre-name":"PVR"{
-        "movie-name":"Avengers"{
-            "release-date":"21/08/2018",
-            "duration":"118",
-            "format":"2D",
-            "language":"English"
+        "MovieName":"RamLeela"{
+"Poster":"something.com",
+"ReleaseDate":"17-01-1997",
+"MovieDuration":"2:30:00",
+"Hero":"Ranveer",
+"Heoine":"Deepika",
+"Director":"Stackroute",
+"Genre":"["Romance","Action"]",
+"Synopsis":"A heroine mad for hero fights against all the hurdles and losses him",
+"Format":"7D",
+"Language":["Telugu","Tamil","English"]
 }
         "no. of shows":"4",
         "show-timings":"10am, 2pm, 6pm, 10pm",
