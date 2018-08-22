@@ -13,11 +13,18 @@ To recommend the movies to a registered Customer.
 
 ### Relationships
 user---follows-->Genre
+
 user--preferredLanguage-->Language
+
 user--livesIn-->city
+
 user--likes-->movie
+
 user--watched-->movie
+
 movie--languageType-->language
+
 movie--releasedIn-->city
+
 movie--ofType-->genre
 
