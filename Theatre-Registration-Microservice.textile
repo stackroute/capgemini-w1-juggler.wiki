@@ -3,7 +3,7 @@ Objective:
   The owner enters all the details of the theatre to get register his theatre.
 
 Description:
-In this micro-service, The theatre owner after logging  into the system and enters all his theatre details like theatre id, name, location, license no., total number and types of seats available in his theatre, number of shows he wants to play. And pushes all these details into the database and message bus where the user can fetch from.
+In this micro-service, The theatre owner after logging  into the system and enters all his theatre details like theatre id, name, location, license no., total number and types of seats available in his theatre. And pushes all these details into the database and message bus where the user can fetch from.
 
  Input: 
 [{
@@ -13,8 +13,7 @@ In this micro-service, The theatre owner after logging  into the system and ente
     "theatre location": "koramangala,3-5-123,opposite:stackroute",
     "theatre license no." : "1006A",
     "Number of seats": "100",
-    "Types of seats": "platinum,gold,silver",
-    "Number of shows": "5",
+    "Types of seats": [{"platinum":"25","gold":"50","silver":"25"}],
      "SeatLayout":"some file"
  }]
 
@@ -26,8 +25,7 @@ Output:
     "theatre location": "koramangala,3-5-123,opposite:stackroute",
     "theatre license no." : "1006A",
     "Number of seats": "100",
-    "Types of seats": "platinum,gold,silver",
-    "Number of shows": "5"
+   "Types of seats": [{"platinum":"25","gold":"50","silver":"25"}],
    "SeatLayout":"some file"
 }]
 
