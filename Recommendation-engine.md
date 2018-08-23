@@ -27,4 +27,4 @@ movie--languageType-->language
 movie--releasedIn-->city
 
 movie--ofType-->genre
-https://drive.google.com/file/d/12WTK1pbEtXkE3jHatRtESjZJ4CaQB7l8/view?usp=sharing
+https://drive.google.com/open?id=1W_N6y1i5QJ9-Z28xJWbnSYXGddb-D-BV
