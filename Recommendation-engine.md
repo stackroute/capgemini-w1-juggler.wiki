@@ -1,4 +1,4 @@
-![](https://drive.google.com/open?id=1W_N6y1i5QJ9-Z28xJWbnSYXGddb-D-BV)###  Objective:
+###  Objective:
 To recommend the movies to a registered Customer.
 
 ###  Description:
