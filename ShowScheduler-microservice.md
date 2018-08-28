@@ -1,21 +1,24 @@
 
 
+
+
     [{
-	"movieId": "1",
-	"theatreId": "1",
+	"movieId": "",
+	"theatreName": "",
 	"city": "",
 	"releaseDate": "",
-	"showCount": "",
-	"week": "",
+	"Count": "",
+         "status":"",
 	"show": [{
-		"showId": "",
-		"showDate": "",
-		"showtiming": "",
-		"remainingSeats": {},
-		"price": {},
-		"status": ""
+		
+		"showtimings": {},
+		"seats": { },
+		"price": { }
 	}]
 }]
+
+
+
 
 
 
