@@ -31,7 +31,7 @@ Input:
             "day":"Friday",
             "showId":"1",
             "showTimings": "10",
-            "action":"off", 
+            "showStatus":"off", 
             "movieCloseDate":{"4", "10:10"}
       }]
 
