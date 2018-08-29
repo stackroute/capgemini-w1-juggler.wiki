@@ -4,8 +4,8 @@ Input:
            [{
 	"theatreName": "asian",	
 	"movieId": "1",
-	"theatrecity": "banglore",
-	"movieOpenDate": "",
+	"theatrecity": "bangalore",
+	"movieOpenDate": "2018-08-28",
 	"Count": "",
          "MovieStatus":"",
 	"show": {
@@ -31,7 +31,7 @@ Input:
             "day":"Friday",
             "showId":"1",
             "showTimings": "10",
-            "showStatus":"off", 
+            "showStatus":"boolean", 
             "movieCloseDate":{"4", "10:10"}
       }]
 
