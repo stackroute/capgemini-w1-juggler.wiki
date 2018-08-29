@@ -9,9 +9,9 @@ Input:
 	"Count": "",
          "MovieStatus":"",
 	"show": {
-		
-		"showtimings": {"10","1","4","8"},
-               "showstatus":""
+		 "showId":{"1","2","3","4"},
+		"showTimings": {"10","1","4","8"},
+               "showStatus":""
 	}	
      }]
 
@@ -29,7 +29,8 @@ Input:
 	    "MovieStatus":"boolean",
             "movieOpenDate":"2018-08-28"
             "day":"Friday",
-            "timeSlot": "10",
+            "showId":"1",
+            "showTimings": "10",
             "action":"off", 
             "movieCloseDate":{"4", "10:10"}
       }]
