@@ -4,6 +4,7 @@
 **Description:**
           In this Micro-service ,we fetch the data(movie-details and theatre details)  provided by the movie-schedule from the message bus. When we search for the particular movie or location from the web-page then it gives the whole details to the user.  
 ![](https://lh3.googleusercontent.com/jUPSbBgnMf9ZNGXQYQskra_fe0U8-f_UPKRJkiWeUbb6LtgPUs2hirJpf3qIs_V0kSsnExL4uJqhsxws1cvl=w1301-h678-rw)
+
 **Input**
 {
 	"theatreId": "5b8a1b73d264c3204798ebd5",
@@ -30,6 +31,7 @@
 	"weekends_Price": ["250", "300", "350"],
 	"weekdays_Price": ["200", "200", "300"]
 }
+
 **OUTPUT:**
     {
   	"cityId": "1",
