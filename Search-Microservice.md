@@ -6,89 +6,62 @@
 ![](https://lh3.googleusercontent.com/jUPSbBgnMf9ZNGXQYQskra_fe0U8-f_UPKRJkiWeUbb6LtgPUs2hirJpf3qIs_V0kSsnExL4uJqhsxws1cvl=w1301-h678-rw)
 **Input**
 {
-“TheatreId”:“1”,
-“TheatreName”:“PVR”,
-“TheatreCity”:“Bangalore”,
-“TheatreLocation”: “koramangala,3-5-123,opposite:stackroute”,
-“TheatreLicenseNo.” : “1006A”,
-“NumberOfSeats”: “100”,
-“TypesOfSeats”: [{"platinum":“25”,“gold”:“50”,“silver”:"25"}],
-“SeatLayout”:“some file"
-“MovieName”:"RamLeela"{
-“MovieTitle”:“RamLeela”,
-“Poster”:“something.com”, 
-“ReleaseDate”:“22/08/2018”, 
-“MovieDuration”:“2:30:00”, 
-“Hero”:“Ranveer”, 
-“Heoine”:“Deepika”, 
-“Director”:“Stackroute”, 
-“Genre”:[“Romance”,“Action”], 
-“Synopsis”:“A heroine mad for hero fights against all the hurdles and losses him”, 
-“Format”:“2D”, 
-“Language”:[“Telugu”,“Tamil”,“English”]
-},
-“ShowNumber”:“4”,
-“ShowTimings”:[“10am”, “1pm”, “6pm”, “10pm”],
-“TicketPrices”:{
-“Weekdays”:{"platinum":“150”,“gold”:“100”,“silver”:"70"},
-“Weekends”:{"platinum":“200”,“gold”:“150”,“silver”:"100"}
-},
-“BookingEndDate”:“29/08/2018”
-} 
+	"theatreId": "5b8a1b73d264c3204798ebd5",
+	"theatreName": "stackroute",
+	"theatreLocation": "koramangala",
+	"theatreCity": "bangalore",
+	"theatreLicenseNo": "100A",
+	"numberOfSeats": "100",
+	"TypeOfSeats": ["platinum", "gold", "silver"],
+	"id": null,
+	"movieName": "Vishnu",
+	"moviePoster": "url",
+	"actors": "some one",
+	"actress": "some other",
+	"directors": "rajmouli",
+	"movieGenres": "Action",
+	"synopsis": "great Movie",
+	"format": "2D",
+	"languages": "Hindi",
+	"movieDuration": "02:30:00",
+	"movieReleaseDate": "24/09/2019",
+	"showNumbers": "4",
+	"showTimings": ["10:00", "13:00", "17:00", "20:00"],
+	"weekends_Price": ["250", "300", "350"],
+	"weekdays_Price": ["200", "200", "300"]
+}
 **OUTPUT:**
     {
-        "cityId":"1",
-        "cityName": "Banglore",
-         "movieList": [
-       {
-           "id": "1",
-           "movieName": "AnnaBond",
-           "moviePoster": null,
-           "synopsis": null,
-           "movieReleasedate": null,
-           "movieDuration": null,
-           "language": [
-               "telugu"
-           ],
-           "movieGenre": null,
-           "format": null,
-           "hero": "appu",
-           "heroine": "priyamani",
-           "director": "vishnu",
-           "theatres": [
-               {
-                   "theatreId": 0,
-                   "theatreName": "abc",
-                   "theatreLocation": "koramangala",
-                   "theatreCity": null,
-                   "seatLayout": null,
-                   "shows": [
-                       {
-                           "showTimings": [
-                               "10",
-                               "1"
-                           ]
-                       }
-                   ]
-               },
-               {
-                   "theatreId": 0,
-                   "theatreName": "abc",
-                   "theatreLocation": "koramangala",
-                   "theatreCity": null,
-                   "seatLayout": null,
-                   "shows": [
-                       {
-                           "showTimings": [
-                               "10",
-                               "1"
-                           ]
-                       }
-                   ]
-               }
-           ]
-         }
-       ]}
+  	"cityId": "1",
+  	"cityName": "bangalore",
+  	"movieList": [{
+  		"id": null,
+  		"movieName": "Vishnu",
+  		"moviePoster": "url",
+  		"synopsis": "great movie",
+  		"movieReleasedate": "24/09/2019",
+  		"movieDuration": "02:30:00",
+  		"language": "Hindi",
+  		"movieGenre": "Action",
+  		"format": "2D",
+  		"hero": "some one",
+  		"heroine": "some other",
+  		"director": "rajmouli",
+  		"theatres": [{
+  			"theatreId": "5b8a1b73d264c3204798ebd5",
+  			"theatreName": "stackroute",
+  			"theatreLocation": "koramangala",
+  			"seatLayout": null,
+  			"showNumbers": "4",
+  			"showTimings": ["10:00", "13:00", "17:00", "20:00"],
+  			"weekends_Price": ["250", "300", "350"],
+  			"weekdays_Price": ["200", "200", "300"],
+  			"numberOfSeats": "100",
+  			"TypeOfSeats": ["platinum", "gold", "silver"]
+  		}]
+  	}]
+
+  }
  
 
 
