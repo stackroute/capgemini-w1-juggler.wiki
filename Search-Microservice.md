@@ -5,6 +5,7 @@
           In this Micro-service ,we fetch the data(movie-details and theatre details)  provided by the movie-schedule from the message bus. When we search for the particular movie or location from the web-page then it gives the whole details to the user.  
 ![](https://lh3.googleusercontent.com/jUPSbBgnMf9ZNGXQYQskra_fe0U8-f_UPKRJkiWeUbb6LtgPUs2hirJpf3qIs_V0kSsnExL4uJqhsxws1cvl=w1301-h678-rw)
 **Input**
+{
 “TheatreId”:“1”,
 “TheatreName”:“PVR”,
 “TheatreCity”:“Bangalore”,
