@@ -1,6 +1,5 @@
 
   Objective: Event producer register his event details to invites people.
-
        Event host login as Event producer with his email and passward, after login he will get his profile page with previously added events (if any). He will add events by entering all details in Event register form, after adding event, Rsvp email service send invitations to all invities email's present in invities variable. 
 
 
